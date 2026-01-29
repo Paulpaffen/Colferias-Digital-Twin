@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/uiTest/ButtonStyle.uss?fileID=7433441132597879392&amp;guid=690040940e5f8454eb273b9a78483174&amp;type=3#ButtonStyle"/>
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:Label text="Buenas Tardes" style="height: 164px; font-size: 47px;"/>
+        <ui:VisualElement style="flex-grow: 1; align-items: stretch; justify-content: space-evenly; align-self: auto; align-content: flex-start;">
+            <ui:Button text="ButtonA" name="Button1" class="buttonStyle"/>
+            <ui:Button text="ButtonB" name="Button2"/>
+            <ui:Button text="ButtonC" name="Button3" class="buttonStyle"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
