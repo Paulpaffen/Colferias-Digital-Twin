@@ -1,0 +1,5 @@
+C:/Users/Usuario/Colferias-Digital-Twin/.utmp/RelWithDebInfo/1l2c1r46/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Usuario/Colferias-Digital-Twin/.utmp/RelWithDebInfo/1l2c1r46/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/Usuario/Colferias-Digital-Twin/.utmp/RelWithDebInfo/1l2c1r46/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/Usuario/Colferias-Digital-Twin/.utmp/RelWithDebInfo/1l2c1r46/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/Usuario/Colferias-Digital-Twin/.utmp/RelWithDebInfo/1l2c1r46/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

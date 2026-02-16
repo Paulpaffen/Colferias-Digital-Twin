@@ -132,6 +132,7 @@ UnityEngine.AI.NavMesh::RemoveLinkInternal
 UnityEngine.AI.NavMesh::RemoveNavMeshDataInternal
 UnityEngine.AI.NavMesh::SetOffMeshConnectionActive
 UnityEngine.AI.NavMeshAgent::set_agentTypeID_Injected
+UnityEngine.AI.NavMeshAgent::set_destination_Injected
 UnityEngine.AI.NavMeshBuilder::UpdateNavMeshDataListInternal_Injected
 UnityEngine.AI.NavMeshBuilder::UpdateNavMeshDataAsyncListInternal_Injected
 UnityEngine.AI.NavMeshBuilder::CollectSourcesInternal_Injected
@@ -351,6 +352,7 @@ UnityEngine.Animator::StringToHash_Injected
 UnityEngine.Animator::GetBoneTransformInternal_Injected
 UnityEngine.Animator::get_avatar_Injected
 UnityEngine.Animator::GetLayerWeight_Injected
+UnityEngine.Animator::Play_Injected
 UnityEngine.Animator::ResetTriggerString_Injected
 UnityEngine.Animator::SetFloatID_Injected
 UnityEngine.Animator::SetFloatString_Injected
@@ -363,6 +365,7 @@ UnityEngine.Application::get_isBatchMode
 UnityEngine.Application::get_isFocused
 UnityEngine.Application::get_isPlaying
 UnityEngine.Application::get_runInBackground
+UnityEngine.Application::get_targetFrameRate
 UnityEngine.Application::get_unityVersionMaj
 UnityEngine.Application::get_unityVersionVer
 UnityEngine.Application::OpenURL_Injected
@@ -377,6 +380,7 @@ UnityEngine.Application::get_streamingAssetsPath_Injected
 UnityEngine.Application::get_unityVersion_Injected
 UnityEngine.Application::get_version_Injected
 UnityEngine.Application::set_runInBackground
+UnityEngine.Application::set_targetFrameRate
 UnityEngine.Application::get_platform
 UnityEngine.AssetBundle::LoadAsset_Internal_Injected
 UnityEngine.AssetBundle::LoadFromFile_Internal_Injected
@@ -406,18 +410,19 @@ UnityEngine.AudioSource::get_isPlaying_Injected
 UnityEngine.AudioSource::get_generatorObject_Injected
 UnityEngine.AudioSource::PlayHelper_Injected
 UnityEngine.AudioSource::PlayOneShotHelper_Injected
-UnityEngine.AudioSource::Play_Injected
 UnityEngine.AudioSource::SetPitch_Injected
 UnityEngine.AudioSource::Stop_Injected
 UnityEngine.AudioSource::set_generatorObject_Injected
 UnityEngine.AudioSource::set_loop_Injected
 UnityEngine.AudioSource::set_panStereo_Injected
 UnityEngine.AudioSource::set_playOnAwake_Injected
+UnityEngine.AudioSource::set_spatialBlend_Injected
 UnityEngine.AudioSource::set_spatialize_Injected
 UnityEngine.AudioSource::set_time_Injected
 UnityEngine.AudioSource::set_volume_Injected
 UnityEngine.Avatar::get_isHuman_Injected
 UnityEngine.Avatar::get_isValid_Injected
+UnityEngine.Avatar::get_humanDescription_Injected
 UnityEngine.Awaitable::IsNativeAwaitableCompleted
 UnityEngine.Awaitable::ReleaseNativeAwaitable
 UnityEngine.Behaviour::get_enabled_Injected
@@ -456,8 +461,10 @@ UnityEngine.Camera::get_farClipPlane_Injected
 UnityEngine.Camera::get_fieldOfView_Injected
 UnityEngine.Camera::get_nearClipPlane_Injected
 UnityEngine.Camera::get_orthographicSize_Injected
+UnityEngine.Camera::AddCommandBufferImpl_Injected
 UnityEngine.Camera::GetStereoProjectionMatrix_Injected
 UnityEngine.Camera::GetStereoViewMatrix_Injected
+UnityEngine.Camera::RemoveAllCommandBuffersImpl_Injected
 UnityEngine.Camera::Render_Injected
 UnityEngine.Camera::ScreenPointToRay_Injected
 UnityEngine.Camera::ScreenToViewportPoint_Injected
@@ -783,6 +790,7 @@ UnityEngine.Experimental.Rendering.GraphicsFormatUtility::GetSwizzleA
 UnityEngine.Experimental.Rendering.GraphicsFormatUtility::GetSwizzleB
 UnityEngine.Experimental.Rendering.GraphicsFormatUtility::GetSwizzleG
 UnityEngine.Experimental.Rendering.GraphicsFormatUtility::GetSwizzleR
+UnityEngine.Experimental.Rendering.GraphicsFormatUtility::GetTextureFormat_Native_GraphicsFormat
 UnityEngine.Experimental.Rendering.ScriptableRuntimeReflectionSystemSettings::ScriptingDirtyReflectionSystemInstance
 UnityEngine.Font::HasCharacter_Injected
 UnityEngine.Font::get_dynamic_Injected
@@ -1061,6 +1069,7 @@ UnityEngine.Joint::set_enablePreprocessing_Injected
 UnityEngine.Joint::set_massScale_Injected
 UnityEngine.JsonUtility::FromJsonInternal_Injected
 UnityEngine.JsonUtility::ToJsonInternal_Injected
+UnityEngine.LayerMask::NameToLayer_Injected
 UnityEngine.Light::get_enableSpotReflector_Injected
 UnityEngine.Light::get_useColorTemperature_Injected
 UnityEngine.Light::get_cookie_Injected
@@ -1088,6 +1097,7 @@ UnityEngine.LightProbesQuery::Create
 UnityEngine.LightProbesQuery::CalculateInterpolatedLightAndOcclusionProbes
 UnityEngine.LightProbesQuery::Destroy
 UnityEngine.LineRenderer::get_useWorldSpace_Injected
+UnityEngine.LineRenderer::get_positionCount_Injected
 UnityEngine.LineRenderer::GetColorGradientCopy_Injected
 UnityEngine.LineRenderer::get_endWidth_Injected
 UnityEngine.LineRenderer::get_startWidth_Injected
@@ -1297,6 +1307,10 @@ UnityEngine.MeshFilter::get_mesh_Injected
 UnityEngine.MeshFilter::get_sharedMesh_Injected
 UnityEngine.MeshFilter::set_mesh_Injected
 UnityEngine.MeshFilter::set_sharedMesh_Injected
+UnityEngine.Microphone::GetMicrophoneDeviceIDFromName_Injected
+UnityEngine.Microphone::GetRecordPosition
+UnityEngine.Microphone::StartRecord_Injected
+UnityEngine.Microphone::EndRecord
 UnityEngine.MonoBehaviour::Internal_IsInvokingAll_Injected
 UnityEngine.MonoBehaviour::IsInvoking_Injected
 UnityEngine.MonoBehaviour::IsObjectMonoBehaviour_Injected
@@ -1363,9 +1377,11 @@ UnityEngine.ObjectDispatcher::EnableTransformTracking
 UnityEngine.ObjectDispatcher::EnableTypeTracking
 UnityEngine.ObjectGUIState::Internal_Create
 UnityEngine.ObjectGUIState::Internal_Destroy
+UnityEngine.ParticleSystem::get_isPlaying_Injected
 UnityEngine.ParticleSystem::EmitOld_Internal_Injected
 UnityEngine.ParticleSystem::Emit_Injected
 UnityEngine.ParticleSystem::Emit_Internal_Injected
+UnityEngine.ParticleSystem::Play_Injected
 UnityEngine.ParticleSystemRenderer::GetMeshes_Injected
 UnityEngine.Physics::CheckBox_Internal_Injected
 UnityEngine.Physics::GetIgnoreCollision_Injected
@@ -1984,6 +2000,7 @@ UnityEngine.SystemInfo::SupportedRenderTargetCount
 UnityEngine.SystemInfo::SupportsMultisampledTextures
 UnityEngine.SystemInfo::MaxGraphicsBufferSize
 UnityEngine.SystemInfo::GetDeviceModel_Injected
+UnityEngine.SystemInfo::GetDeviceName_Injected
 UnityEngine.SystemInfo::GetDeviceUniqueIdentifier_Injected
 UnityEngine.SystemInfo::GetGraphicsDeviceName_Injected
 UnityEngine.SystemInfo::GetGraphicsDeviceVendor_Injected

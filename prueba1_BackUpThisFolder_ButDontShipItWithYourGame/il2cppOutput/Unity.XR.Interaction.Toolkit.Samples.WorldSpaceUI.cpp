@@ -967,7 +967,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 131635
+// Method Definition Index: 136699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tEE13FCD38044EA49B98AA309AFD00316E8CD9275 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m0D94823F6215CFE6D94D60BA166B5EA2E4109D02 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1001,7 +1001,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tEE13FCD38044EA49B98AA309AFD00
 		return L_6;
 	}
 }
-// Method Definition Index: 131636
+// Method Definition Index: 136700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m2B233C35E06E7F16D87EEF20F3574FFED5B1727B (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tB73732EB7B7492A15E256532CC9CCC863223BB08* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1087,27 +1087,27 @@ IL2CPP_EXTERN_C void MonoScriptData_tEE13FCD38044EA49B98AA309AFD00316E8CD9275_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 131637
+// Method Definition Index: 136701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ButtonEventSample_get_onButtonClicked_mE5B610F4610D5E8F9F9E91451E316880367B1A70 (ButtonEventSample_t583B886F0C8D48EB0AFF212A1C5B5C009FE2B2FD* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:21>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:21>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = __this->___m_OnButtonClicked;
 		return L_0;
 	}
 }
-// Method Definition Index: 131638
+// Method Definition Index: 136702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_set_onButtonClicked_mE698CC23F702133DA81646CDA12DCD4E8AF142E2 (ButtonEventSample_t583B886F0C8D48EB0AFF212A1C5B5C009FE2B2FD* __this, UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:22>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:22>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = ___0_value;
 		__this->___m_OnButtonClicked = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnButtonClicked), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 131639
+// Method Definition Index: 136703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_Start_m9D86C6005FC5D94727F262A200B26F7D0FBF5C8B (ButtonEventSample_t583B886F0C8D48EB0AFF212A1C5B5C009FE2B2FD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1126,11 +1126,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_Start_m9D86C6005FC5D94
 	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* V_0 = NULL;
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* V_1 = NULL;
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:34>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:34>
 		UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* L_0;
 		L_0 = Component_GetComponent_TisUIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77_m50669A283DE0DEFD0FFB1F42B965E6FCD460901F(__this, Component_GetComponent_TisUIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77_m50669A283DE0DEFD0FFB1F42B965E6FCD460901F_RuntimeMethod_var);
 		V_0 = L_0;
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:35>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:35>
 		UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* L_1 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
@@ -1141,20 +1141,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_Start_m9D86C6005FC5D94
 		}
 	}
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:37>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:37>
 		UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* L_3 = V_0;
 		NullCheck(L_3);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4;
 		L_4 = UIDocument_get_rootVisualElement_mA6214AAAA8DE0A4DE36AA35F9A98CF8065ED51E1(L_3, NULL);
 		V_1 = L_4;
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:38>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:38>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_5 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(UQueryExtensions_t1271382882DF1B8FEEDE5EFA510405ABA7BD3426_il2cpp_TypeInfo_var);
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_6;
 		L_6 = UQueryExtensions_Q_TisButton_t8EC3B431665F84C0B637C11B0EA29236828646C2_m36B6EBB624A0831C6B20C70F93EF0517B65A8D75(L_5, (String_t*)NULL, (String_t*)NULL, UQueryExtensions_Q_TisButton_t8EC3B431665F84C0B637C11B0EA29236828646C2_m36B6EBB624A0831C6B20C70F93EF0517B65A8D75_RuntimeMethod_var);
 		__this->___m_Button = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Button), (void*)L_6);
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:39>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:39>
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_7 = __this->___m_Button;
 		if (!L_7)
 		{
@@ -1162,7 +1162,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_Start_m9D86C6005FC5D94
 		}
 	}
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:40>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:40>
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_8 = __this->___m_Button;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_9, __this, (intptr_t)((void*)ButtonEventSample_HandleButtonClicked_mB8DCA50E771EA6623E1C504F41B9E5EE45398EBA_RuntimeMethod_var), NULL);
@@ -1172,7 +1172,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_Start_m9D86C6005FC5D94
 
 IL_0044:
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:43>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:43>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_10 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(UQueryExtensions_t1271382882DF1B8FEEDE5EFA510405ABA7BD3426_il2cpp_TypeInfo_var);
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_11;
@@ -1183,11 +1183,11 @@ IL_0044:
 
 IL_0056:
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:46>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:46>
 		return;
 	}
 }
-// Method Definition Index: 131640
+// Method Definition Index: 136704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_HandleButtonClicked_mB8DCA50E771EA6623E1C504F41B9E5EE45398EBA (ButtonEventSample_t583B886F0C8D48EB0AFF212A1C5B5C009FE2B2FD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1198,7 +1198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_HandleButtonClicked_mB
 	}
 	float V_0 = 0.0f;
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:50>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:50>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = __this->___m_OnButtonClicked;
 		if (!L_0)
 		{
@@ -1206,7 +1206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_HandleButtonClicked_mB
 		}
 	}
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:51>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:51>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_1 = __this->___m_OnButtonClicked;
 		NullCheck(L_1);
 		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(L_1, NULL);
@@ -1214,7 +1214,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample_HandleButtonClicked_mB
 
 IL_0013:
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:53>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:53>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_2 = __this->___m_Label;
 		if (!L_2)
 		{
@@ -1222,7 +1222,7 @@ IL_0013:
 		}
 	}
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:54>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:54>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_3 = __this->___m_Label;
 		float L_4;
 		L_4 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
@@ -1237,11 +1237,11 @@ IL_0013:
 
 IL_003d:
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:55>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 131641
+// Method Definition Index: 136705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample__ctor_m420A3FCD2739419CEA47DC14E3258161233F6207 (ButtonEventSample_t583B886F0C8D48EB0AFF212A1C5B5C009FE2B2FD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1251,7 +1251,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventSample__ctor_m420A3FCD2739419
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Usuario/CorferiasDigitalTwin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:14>
+		//<source_info:C:/Users/Usuario/Colferias-Digital-Twin/Assets/Samples/XR Interaction Toolkit/3.3.1/World Space UI/Scripts/ButtonEventSample.cs:14>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = (UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977*)il2cpp_codegen_object_new(UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977_il2cpp_TypeInfo_var);
 		UnityEvent__ctor_m03D3E5121B9A6100351984D0CE3050B909CD3235(L_0, NULL);
 		__this->___m_OnButtonClicked = L_0;

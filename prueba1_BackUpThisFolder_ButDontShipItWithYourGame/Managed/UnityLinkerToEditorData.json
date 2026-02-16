@@ -31,7 +31,9 @@
           {
             "name": "NavMeshSettings",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -48,7 +50,9 @@
           {
             "name": "AnimationClip",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -56,7 +60,9 @@
           {
             "name": "Animator",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -64,7 +70,9 @@
           {
             "name": "AnimatorController",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -78,15 +86,9 @@
           {
             "name": "Avatar",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          },
-          {
-            "name": "Behaviour",
-            "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -105,9 +107,7 @@
           },
           {
             "name": "PositionConstraint",
-            "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
@@ -136,7 +136,9 @@
           {
             "name": "AudioBehaviour",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -144,7 +146,9 @@
           {
             "name": "AudioClip",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -152,7 +156,9 @@
           {
             "name": "AudioListener",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -166,7 +172,9 @@
           {
             "name": "AudioResource",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -174,7 +182,9 @@
           {
             "name": "AudioSource",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -184,12 +194,6 @@
             "scenes": [],
             "dependencyType": 1,
             "icon": null
-          },
-          {
-            "name": "Required by Video Module",
-            "scenes": [],
-            "dependencyType": 2,
-            "icon": "package/com.unity.modules.video"
           }
         ]
       },
@@ -211,7 +215,9 @@
           {
             "name": "Camera",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -225,7 +231,7 @@
           {
             "name": "ComputeShader",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/menu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -233,7 +239,9 @@
           {
             "name": "Cubemap",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -253,7 +261,9 @@
           {
             "name": "EditorExtension",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -267,7 +277,9 @@
           {
             "name": "GameObject",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -285,6 +297,14 @@
             "icon": null
           },
           {
+            "name": "Halo",
+            "scenes": [
+              "Assets/Scenes/colivri.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
             "name": "InputManager",
             "scenes": [],
             "dependencyType": 1,
@@ -292,14 +312,18 @@
           },
           {
             "name": "LODGroup",
-            "scenes": [],
+            "scenes": [
+              "Assets/Scenes/colivri.unity"
+            ],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "LevelGameManager",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -307,7 +331,8 @@
           {
             "name": "Light",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -333,7 +358,9 @@
           {
             "name": "LightmapSettings",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -353,7 +380,9 @@
           {
             "name": "Material",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -361,7 +390,9 @@
           {
             "name": "Mesh",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -369,7 +400,9 @@
           {
             "name": "MeshFilter",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -377,7 +410,9 @@
           {
             "name": "MeshRenderer",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -385,7 +420,9 @@
           {
             "name": "MonoBehaviour",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -399,7 +436,9 @@
           {
             "name": "MonoScript",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -407,7 +446,9 @@
           {
             "name": "NamedObject",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -445,23 +486,24 @@
           {
             "name": "RectTransform",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity"
             ],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "ReflectionProbe",
-            "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "RenderSettings",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -469,7 +511,7 @@
           {
             "name": "RenderTexture",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/menu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -495,7 +537,9 @@
           {
             "name": "Shader",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -509,7 +553,9 @@
           {
             "name": "SkinnedMeshRenderer",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -523,7 +569,9 @@
           {
             "name": "SortingGroup",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -531,7 +579,9 @@
           {
             "name": "Sprite",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -545,7 +595,9 @@
           {
             "name": "SpriteRenderer",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -827,12 +879,6 @@
             "icon": "package/com.unity.modules.vr"
           },
           {
-            "name": "Required by Video Module",
-            "scenes": [],
-            "dependencyType": 2,
-            "icon": "package/com.unity.modules.video"
-          },
-          {
             "name": "Required by XR Module",
             "scenes": [],
             "dependencyType": 2,
@@ -1084,7 +1130,9 @@
           {
             "name": "BoxCollider",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1092,7 +1140,9 @@
           {
             "name": "CapsuleCollider",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1130,7 +1180,8 @@
           {
             "name": "MeshCollider",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1150,7 +1201,9 @@
           {
             "name": "Rigidbody",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1158,7 +1211,9 @@
           {
             "name": "SphereCollider",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity",
+              "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1471,12 +1526,6 @@
             "icon": "package/com.unity.modules.vr"
           },
           {
-            "name": "Required by Video Module",
-            "scenes": [],
-            "dependencyType": 2,
-            "icon": "package/com.unity.modules.video"
-          },
-          {
             "name": "Required by XR Module",
             "scenes": [],
             "dependencyType": 2,
@@ -1521,12 +1570,6 @@
             "scenes": [],
             "dependencyType": 2,
             "icon": "package/com.unity.modules.unitywebrequest"
-          },
-          {
-            "name": "Required by Video Module",
-            "scenes": [],
-            "dependencyType": 2,
-            "icon": "package/com.unity.modules.video"
           }
         ]
       },
@@ -1587,7 +1630,8 @@
           {
             "name": "Font",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/colivri.unity",
+              "Assets/Scenes/menu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1630,23 +1674,21 @@
           {
             "name": "Canvas",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/menu.unity"
             ],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "CanvasGroup",
-            "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "CanvasRenderer",
             "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
+              "Assets/Scenes/menu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1656,12 +1698,6 @@
             "scenes": [],
             "dependencyType": 2,
             "icon": "package/com.unity.modules.uielements"
-          },
-          {
-            "name": "Required by Video Module",
-            "scenes": [],
-            "dependencyType": 2,
-            "icon": "package/com.unity.modules.video"
           }
         ]
       },
@@ -1782,12 +1818,6 @@
             "scenes": [],
             "dependencyType": 2,
             "icon": "package/com.unity.modules.unityanalytics"
-          },
-          {
-            "name": "Required by Video Module",
-            "scenes": [],
-            "dependencyType": 2,
-            "icon": "package/com.unity.modules.video"
           }
         ]
       },
@@ -1829,27 +1859,6 @@
       {
         "name": "VR",
         "dependencies": []
-      },
-      {
-        "name": "Video",
-        "dependencies": [
-          {
-            "name": "VideoClip",
-            "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          },
-          {
-            "name": "VideoPlayer",
-            "scenes": [
-              "Assets/Samples/Meta XR Interaction \u200BSDK/83.0.0/Example Scenes/UISetExamples.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          }
-        ]
       },
       {
         "name": "XR",
