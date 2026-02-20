@@ -1,0 +1,1 @@
+C:\Users\palep\Colferias-Digital-Twin\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\4pt3p2p3\obj\arm64-v8a
