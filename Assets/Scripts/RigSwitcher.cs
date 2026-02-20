@@ -4,7 +4,7 @@ public class RigSwitcher : MonoBehaviour
 {
     [SerializeField] private GameObject openXRRig;
     [SerializeField] private GameObject metaRig;
-    [SerializeField] private OVRPassthroughLayer passthroughLayer;
+    [SerializeField] private GameObject passthroughObject;
 
     private bool isInMR = false;
 
@@ -36,7 +36,7 @@ public class RigSwitcher : MonoBehaviour
 
         if (openXRRig) openXRRig.SetActive(false);
         if (metaRig) metaRig.SetActive(true);
-        if (passthroughLayer) passthroughLayer.enabled = true;
+        if (passthroughObject) passthroughObject.SetActive(true);
 
         Debug.Log("Switched to MR mode");
     }
@@ -49,7 +49,7 @@ public class RigSwitcher : MonoBehaviour
 
         if (metaRig) metaRig.SetActive(false);
         if (openXRRig) openXRRig.SetActive(true);
-        if (passthroughLayer) passthroughLayer.enabled = false;
+        if (passthroughObject) passthroughObject.SetActive(false);
 
         Debug.Log("Switched to VR mode");
     }

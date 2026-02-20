@@ -3,8 +3,8 @@
     <ui:VisualElement style="flex-grow: 1;">
         <ui:Label text="Bienvenidos" style="height: 164px; font-size: 47px; background-position-x: center; -unity-background-image-tint-color: rgb(0, 0, 0); background-size: 100% 100%; -unity-text-align: middle-center;"/>
         <ui:VisualElement style="flex-grow: 1; align-items: stretch; justify-content: space-evenly; align-self: auto; align-content: flex-start;">
-            <ui:Button text="Ir a Colivri" name="Button1" class="buttonStyle"/>
-            <ui:Button text="Ir a Corferias" name="Button3" class="buttonStyle"/>
+            <ui:Button text="Ir a Realidad Virtual" name="Button1" class="buttonStyle"/>
+            <ui:Button text="Ir a Realidad Mixta" name="Button3" class="buttonStyle"/>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

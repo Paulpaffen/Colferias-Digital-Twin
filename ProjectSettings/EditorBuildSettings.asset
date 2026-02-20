@@ -9,6 +9,12 @@ EditorBuildSettings:
     path: Assets/Scenes/menu.unity
     guid: 5d52047672f98d84c9c909fec53623cf
   - enabled: 1
+    path: Assets/Scenes/ub/MRUB.unity
+    guid: 51b2216a69cbd4f43bdb06c693805a44
+  - enabled: 1
+    path: Assets/Scenes/ub/menuUb.unity
+    guid: dfaa3f53983b13b44a2d24d450c4ceeb
+  - enabled: 1
     path: Assets/Scenes/ub/pruebas.unity
     guid: 873ed955c68c5dd44beb5954518a0626
   - enabled: 1

@@ -5,7 +5,7 @@ public class UbiqAvatarInputAdapter : MonoBehaviour
     [SerializeField] private RigSwitcher rigSwitcher;
     [SerializeField] private Transform ubiqAvatarInput;
 
-    private void LateUpdate()
+    private void Update()
     {
         if (!rigSwitcher || !ubiqAvatarInput)
         {
