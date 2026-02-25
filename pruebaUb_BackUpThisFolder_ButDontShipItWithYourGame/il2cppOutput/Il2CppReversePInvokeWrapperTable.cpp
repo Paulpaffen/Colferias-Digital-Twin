@@ -107,6 +107,18 @@ struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974
 	float ___z;
 	float ___w;
 };
+struct RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 
+{
+	int32_t ___m_XMin;
+	int32_t ___m_YMin;
+	int32_t ___m_Width;
+	int32_t ___m_Height;
+};
+struct Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A 
+{
+	int32_t ___m_X;
+	int32_t ___m_Y;
+};
 struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
 {
 	float ___x;
@@ -180,6 +192,10 @@ struct RTCSdpType_tE8C84087161E44B64E85420AFFE3242C55DDD893
 {
 	int32_t ___value__;
 };
+struct TextureFormat_t87A73E4A3850D3410DC211676FC14B94226C1C1D 
+{
+	int32_t ___value__;
+};
 struct XRHandAlignmentCondition_t13FC4C637088B5ADDE4481264053CF94BA460508 
 {
 	int32_t ___value__;
@@ -224,6 +240,14 @@ struct unitytls_x509verify_result_tBD0B93AE208F14C2C6CD925F0702A269BFE66FF0
 {
 	uint32_t ___value__;
 };
+struct AsyncConversionStatus_tB9035BBA640774DAFF34FEEE5DF141A2F24E1236 
+{
+	int32_t ___value__;
+};
+struct Transformation_t26ED8CF20E035506740A8504E00ECD67AF5FD137 
+{
+	int32_t ___value__;
+};
 struct ConstrainedAxisDisplacementMode_tD0D006CF6180CF03AAA4B1BD5DF7C56B126CA7C4 
 {
 	int32_t ___value__;
@@ -234,6 +258,13 @@ struct PerformanceChangeNotification_t68CEE147E0116EB9C4506C2573D8FE5BAFD2803F
 	int32_t ___subDomain;
 	int32_t ___fromLevel;
 	int32_t ___toLevel;
+};
+struct ConversionParams_t062706B15E2C508C54473A1FD72013C4381CCB62 
+{
+	RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___m_InputRect;
+	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___m_OutputDimensions;
+	int32_t ___m_Format;
+	int32_t ___m_Transformation;
 };
 struct IntPtr_t_StaticFields
 {
@@ -247,6 +278,7 @@ struct Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_StaticFields
 #pragma clang diagnostic pop
 #endif
 
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_ARCameraBackground_BeforeBackgroundRenderHandler_m3B215B54CFB6F6F00A724D9A6BE66808593ABFCD(int32_t ___0_eventId);
 extern "C" int32_t CDECL ReversePInvokeWrapper_AutoFreeAllocator_Try_m4FFF073754714947DFC8F4D7134E74CDC78C019C(intptr_t ___0_state, Block_tCCF620817FE305B5BF7B0FB7705B4571F976C4E3* ___1_block);
 extern "C" int32_t CDECL ReversePInvokeWrapper_AutoFreeAllocator_TryU24BurstManaged_mE86E6DC99C88B259454710D7CC1906F995968ECF(intptr_t ___0_state, Block_tCCF620817FE305B5BF7B0FB7705B4571F976C4E3* ___1_block);
 extern "C" float CDECL ReversePInvokeWrapper_BurstLerpUtility_BezierLerp_m220183D42AD0C46098A917051EC1D5758BD73DB3(float ___0_start, float ___1_end, float ___2_t, float ___3_controlHeightFactor);
@@ -362,6 +394,7 @@ extern "C" void CDECL ReversePInvokeWrapper_WebRTC_OnSetRemoteDescription_m78DFB
 extern "C" void CDECL ReversePInvokeWrapper_WebRTC_OnSetTransformedFrame_m14A0FCDDE2CDF7F82E67A31B0748E5B970D6F157(intptr_t ___0_ptr, intptr_t ___1_frame);
 extern "C" int32_t CDECL ReversePInvokeWrapper_X86_DoGetCSRTrampoline_mFFBFD9D1618E08CBB4E263D811ED0782B31FA299();
 extern "C" void CDECL ReversePInvokeWrapper_X86_DoSetCSRTrampoline_mAD4DB2BFB00E514CED43990AD8CC823B3EBF666C(int32_t ___0_bits);
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_XRCpuImage_OnAsyncConversionComplete_mDC3A0C88A34909C9D08E4BE7E94C8E27E2BB3D3C(int32_t ___0_status, ConversionParams_t062706B15E2C508C54473A1FD72013C4381CCB62 ___1_conversionParams, intptr_t ___2_dataPtr, int32_t ___3_dataLength, intptr_t ___4_context);
 extern "C" float CDECL ReversePInvokeWrapper_XRFingerShapeMath_CalculateBaseCurl_mB54E08EEF707BF04509E8552BAA70A5215EAC23F(float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___0_position0, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___1_position1, quaternion_tD6BCBECAF088B9EBAE2345EC8534C7A1A4C910D4* ___2_rotation1, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___3_position2, float ___4_minimumDegrees, float ___5_maximumDegrees);
 extern "C" float CDECL ReversePInvokeWrapper_XRFingerShapeMath_CalculateBaseCurlThumb_mDC35371CFEA8DE448C7C5A28417FA97E0C3CBF69(float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___0_wristPosition, quaternion_tD6BCBECAF088B9EBAE2345EC8534C7A1A4C910D4* ___1_wristRotation, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___2_thisPosition1, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___3_thisPosition2, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___4_nextPosition1, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___5_nextPosition2, float ___6_minimumDegrees, float ___7_maximumDegrees);
 extern "C" float CDECL ReversePInvokeWrapper_XRFingerShapeMath_CalculateFullCurl_m8E288CD4FEE81C67D9884301E7EF42438B658D1A(int32_t ___0_fingerID, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___1_position0, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___2_position1, quaternion_tD6BCBECAF088B9EBAE2345EC8534C7A1A4C910D4* ___3_rotation1, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___4_position2, quaternion_tD6BCBECAF088B9EBAE2345EC8534C7A1A4C910D4* ___5_rotation2, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___6_position3, quaternion_tD6BCBECAF088B9EBAE2345EC8534C7A1A4C910D4* ___7_rotation3, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___8_position4, float ___9_minimumDegrees1, float ___10_maximumDegrees1, float ___11_minimumDegrees2, float ___12_maximumDegrees2, float ___13_minimumDegrees3, float ___14_maximumDegrees3);
@@ -413,8 +446,9 @@ extern "C" void CDECL ReversePInvokeWrapper_UserCondition_GetReferenceDirection_
 
 
 IL2CPP_EXTERN_C const Il2CppMethodPointer g_ReversePInvokeWrapperPointers[];
-const Il2CppMethodPointer g_ReversePInvokeWrapperPointers[163] = 
+const Il2CppMethodPointer g_ReversePInvokeWrapperPointers[165] = 
 {
+	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_ARCameraBackground_BeforeBackgroundRenderHandler_m3B215B54CFB6F6F00A724D9A6BE66808593ABFCD),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_AutoFreeAllocator_Try_m4FFF073754714947DFC8F4D7134E74CDC78C019C),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_AutoFreeAllocator_TryU24BurstManaged_mE86E6DC99C88B259454710D7CC1906F995968ECF),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_BurstLerpUtility_BezierLerp_m220183D42AD0C46098A917051EC1D5758BD73DB3),
@@ -530,6 +564,7 @@ const Il2CppMethodPointer g_ReversePInvokeWrapperPointers[163] =
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_WebRTC_OnSetTransformedFrame_m14A0FCDDE2CDF7F82E67A31B0748E5B970D6F157),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_X86_DoGetCSRTrampoline_mFFBFD9D1618E08CBB4E263D811ED0782B31FA299),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_X86_DoSetCSRTrampoline_mAD4DB2BFB00E514CED43990AD8CC823B3EBF666C),
+	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_XRCpuImage_OnAsyncConversionComplete_mDC3A0C88A34909C9D08E4BE7E94C8E27E2BB3D3C),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_XRFingerShapeMath_CalculateBaseCurl_mB54E08EEF707BF04509E8552BAA70A5215EAC23F),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_XRFingerShapeMath_CalculateBaseCurlThumb_mDC35371CFEA8DE448C7C5A28417FA97E0C3CBF69),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_XRFingerShapeMath_CalculateFullCurl_m8E288CD4FEE81C67D9884301E7EF42438B658D1A),
