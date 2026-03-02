@@ -13,6 +13,12 @@ namespace Oculus.Interaction.Samples
         public Action<string> WhenSceneLoaded = delegate { };
         private int _waitingCount = 0;
 
+        [Header("Fade Settings")]
+        [SerializeField] private bool _useFade = true;
+        [SerializeField] private float _fadeOutDuration = 0.5f;
+        [SerializeField] private float _fadeInDuration = 0.5f;
+        [SerializeField] private float _blackScreenDelay = 0.5f;
+
         public void Load(string sceneName)
         {
             if (_loading) return;
@@ -52,6 +58,12 @@ namespace Oculus.Interaction.Samples
 
         private IEnumerator LoadSceneAsync(string sceneName)
         {
+            // Fade a negro antes de cargar
+            if (_useFade && VRFadeScreen.instance != null)
+            {
+                yield return StartCoroutine(VRFadeScreen.instance.FadeOut(_fadeOutDuration));
+            }
+
             AsyncOperation asyncLoad;
 #if UNITY_EDITOR
             if (_sceneNameToPath.TryGetValue(sceneName, out string scenePath))
@@ -70,8 +82,21 @@ namespace Oculus.Interaction.Samples
                 yield return null;
             }
 
+            // Espera extra en negro para que todo se inicialice
+            if (_useFade)
+            {
+                yield return new WaitForSeconds(_blackScreenDelay);
+                yield return new WaitForEndOfFrame();
+            }
+
             _loading = false;
             WhenSceneLoaded.Invoke(sceneName);
+
+            // Fade desde negro después de cargar
+            if (_useFade && VRFadeScreen.instance != null)
+            {
+                yield return StartCoroutine(VRFadeScreen.instance.FadeIn(_fadeInDuration));
+            }
         }
     }
 }

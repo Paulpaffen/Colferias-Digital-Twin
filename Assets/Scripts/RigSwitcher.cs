@@ -34,6 +34,14 @@ public class RigSwitcher : MonoBehaviour
 
         isInMR = true;
 
+        // Sync X and Z position from OpenXR rig to Meta rig before activating
+        if (openXRRig && metaRig)
+        {
+            var openXRPos = openXRRig.transform.position;
+            var metaPos = metaRig.transform.position;
+            metaRig.transform.position = new Vector3(openXRPos.x, metaPos.y, openXRPos.z);
+        }
+
         if (openXRRig) openXRRig.SetActive(false);
         if (metaRig) metaRig.SetActive(true);
         if (passthroughObject) passthroughObject.SetActive(true);
@@ -46,6 +54,14 @@ public class RigSwitcher : MonoBehaviour
         if (!isInMR) return;
 
         isInMR = false;
+
+        // Sync X and Z position from Meta rig to OpenXR rig before activating
+        if (openXRRig && metaRig)
+        {
+            var metaPos = metaRig.transform.position;
+            var openXRPos = openXRRig.transform.position;
+            openXRRig.transform.position = new Vector3(metaPos.x, openXRPos.y, metaPos.z);
+        }
 
         if (metaRig) metaRig.SetActive(false);
         if (openXRRig) openXRRig.SetActive(true);
