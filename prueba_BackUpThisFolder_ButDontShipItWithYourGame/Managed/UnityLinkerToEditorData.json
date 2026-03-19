@@ -1241,6 +1241,7 @@
             "name": "MeshCollider",
             "scenes": [
               "Assets/Scenes/ub/colivriUb.unity",
+              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/pruebas.unity"
             ],
             "dependencyType": 0,
