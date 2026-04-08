@@ -2909,6 +2909,11 @@ MonoBehaviour:
   verticalOffset: 1
   cubeScale: {x: 0.25, y: 0.25, z: 0.25}
   cubeMaterial: {fileID: 0}
+  compensateRemoteTeleports: 1
+  remoteMinTeleportDistance: 2
+  remoteExpectedStepDistance: 6
+  remoteStepDistanceTolerance: 1
+  snapRemoteTeleportsToWorldCardinals: 1
 --- !u!114 &2051956503
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -44,7 +44,7 @@ public class TeleportPointFollower : MonoBehaviour
             return;
         }
 
-        var position = target.position;
+        var position = GetFollowPosition();
         if (useWorldCardinalDirection)
         {
             var distance = Mathf.Abs(leftDistance);
@@ -56,7 +56,7 @@ public class TeleportPointFollower : MonoBehaviour
                 _ => Vector3.back * distance,
             };
 
-            position.y = target.position.y + verticalOffset;
+            position.y += verticalOffset;
             transform.position = position;
 
             transform.rotation = worldCardinalDirection switch
@@ -92,5 +92,24 @@ public class TeleportPointFollower : MonoBehaviour
         {
             transform.rotation = Quaternion.LookRotation(forward.normalized, Vector3.up);
         }
+    }
+
+    private Vector3 GetFollowPosition()
+    {
+        var position = target.position;
+
+        if (!cachedXROrigin)
+        {
+            cachedXROrigin = target.GetComponent<XROrigin>() ?? FindAnyObjectByType<XROrigin>();
+        }
+
+        if (cachedXROrigin && target == cachedXROrigin.transform && Camera.main)
+        {
+            var cameraPosition = Camera.main.transform.position;
+            position.x = cameraPosition.x;
+            position.z = cameraPosition.z;
+        }
+
+        return position;
     }
 }

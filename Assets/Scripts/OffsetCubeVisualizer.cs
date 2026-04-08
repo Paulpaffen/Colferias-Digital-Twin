@@ -14,10 +14,19 @@ public class OffsetCubeVisualizer : MonoBehaviour
     [SerializeField] private float verticalOffset = 1.6f;
     [SerializeField] private Vector3 cubeScale = new Vector3(0.25f, 0.25f, 0.25f);
     [SerializeField] private Material cubeMaterial;
+    [SerializeField] private bool compensateRemoteTeleports = true;
+    [SerializeField] private float remoteMinTeleportDistance = 2f;
+    [SerializeField] private float remoteExpectedStepDistance = 6f;
+    [SerializeField] private float remoteStepDistanceTolerance = 1f;
+    [SerializeField] private bool snapRemoteTeleportsToWorldCardinals = true;
 
     private readonly Dictionary<int, Transform> targetsById = new();
     private readonly Dictionary<int, Transform> cubesById = new();
     private readonly HashSet<int> activeIds = new();
+    private readonly Dictionary<int, string> remotePeerIdByTargetId = new();
+    private readonly HashSet<string> activeRemotePeerIds = new();
+    private readonly Dictionary<string, Vector3> remoteCompensationOffsetByPeerId = new();
+    private readonly Dictionary<string, Vector3> remoteLastPositionByPeerId = new();
 
     private float nextRefreshTime;
     private Material runtimeFallbackMaterial;
@@ -52,6 +61,7 @@ public class OffsetCubeVisualizer : MonoBehaviour
     private void RefreshTargets()
     {
         activeIds.Clear();
+        activeRemotePeerIds.Clear();
 
         foreach (var target in manualTargets)
         {
@@ -72,7 +82,7 @@ public class OffsetCubeVisualizer : MonoBehaviour
                     continue;
                 }
 
-                AddTarget(ResolveAvatarTrackingTransform(avatar));
+                AddTarget(ResolveAvatarTrackingTransform(avatar), avatar.Peer.uuid);
             }
         }
 
@@ -119,7 +129,7 @@ public class OffsetCubeVisualizer : MonoBehaviour
         return avatar.transform;
     }
 
-    private void AddTarget(Transform target)
+    private void AddTarget(Transform target, string remotePeerId = null)
     {
         if (!target || target == localUserTransform)
         {
@@ -129,6 +139,12 @@ public class OffsetCubeVisualizer : MonoBehaviour
         var id = target.GetInstanceID();
         activeIds.Add(id);
         targetsById[id] = target;
+
+        if (!string.IsNullOrEmpty(remotePeerId))
+        {
+            remotePeerIdByTargetId[id] = remotePeerId;
+            activeRemotePeerIds.Add(remotePeerId);
+        }
 
         if (!cubesById.ContainsKey(id))
         {
@@ -211,14 +227,31 @@ public class OffsetCubeVisualizer : MonoBehaviour
         {
             cubesById.Remove(id);
             targetsById.Remove(id);
+            remotePeerIdByTargetId.Remove(id);
         }
 
+        var stalePeerIds = ListPool<string>.Get();
+        foreach (var pair in remoteCompensationOffsetByPeerId)
+        {
+            if (!activeRemotePeerIds.Contains(pair.Key))
+            {
+                stalePeerIds.Add(pair.Key);
+            }
+        }
+
+        foreach (var peerId in stalePeerIds)
+        {
+            remoteCompensationOffsetByPeerId.Remove(peerId);
+            remoteLastPositionByPeerId.Remove(peerId);
+        }
+
+        ListPool<string>.Release(stalePeerIds);
         ListPool<int>.Release(toRemove);
     }
 
     private void UpdateCubePositions()
     {
-        var offset = offsetTracker ? offsetTracker.CurrentOffset : Vector3.zero;
+        var localOffset = offsetTracker ? offsetTracker.CurrentOffset : Vector3.zero;
 
         foreach (var pair in cubesById)
         {
@@ -227,8 +260,70 @@ public class OffsetCubeVisualizer : MonoBehaviour
                 continue;
             }
 
-            pair.Value.position = target.position + offset + (Vector3.up * verticalOffset);
+            var targetPosition = target.position;
+            if (compensateRemoteTeleports && remotePeerIdByTargetId.TryGetValue(pair.Key, out var remotePeerId) && !string.IsNullOrEmpty(remotePeerId))
+            {
+                if (remoteLastPositionByPeerId.TryGetValue(remotePeerId, out var previousPosition))
+                {
+                    var remoteDelta = targetPosition - previousPosition;
+                    var horizontalDelta = Vector3.ProjectOnPlane(remoteDelta, Vector3.up);
+                    var minDistance = Mathf.Max(0f, remoteMinTeleportDistance);
+                    if (horizontalDelta.sqrMagnitude >= (minDistance * minDistance)
+                        && TrySnapRemoteTeleportDelta(horizontalDelta, out var snappedDelta))
+                    {
+                        remoteCompensationOffsetByPeerId.TryGetValue(remotePeerId, out var currentCompensation);
+                        remoteCompensationOffsetByPeerId[remotePeerId] = currentCompensation + snappedDelta;
+                    }
+                }
+
+                remoteLastPositionByPeerId[remotePeerId] = targetPosition;
+
+                if (remoteCompensationOffsetByPeerId.TryGetValue(remotePeerId, out var remoteCompensation))
+                {
+                    targetPosition -= remoteCompensation;
+                }
+            }
+
+            pair.Value.position = targetPosition + localOffset + (Vector3.up * verticalOffset);
         }
+    }
+
+    private bool TrySnapRemoteTeleportDelta(Vector3 horizontalDelta, out Vector3 snappedDelta)
+    {
+        snappedDelta = horizontalDelta;
+
+        if (remoteExpectedStepDistance <= 0.001f)
+        {
+            return true;
+        }
+
+        var magnitude = horizontalDelta.magnitude;
+        var steps = Mathf.Max(1, Mathf.RoundToInt(magnitude / remoteExpectedStepDistance));
+        var snappedMagnitude = steps * remoteExpectedStepDistance;
+
+        if (Mathf.Abs(magnitude - snappedMagnitude) > Mathf.Max(0.01f, remoteStepDistanceTolerance))
+        {
+            return false;
+        }
+
+        var direction = horizontalDelta.normalized;
+        if (snapRemoteTeleportsToWorldCardinals)
+        {
+            var x = Mathf.Abs(direction.x);
+            var z = Mathf.Abs(direction.z);
+
+            if (x >= z)
+            {
+                direction = new Vector3(Mathf.Sign(direction.x), 0f, 0f);
+            }
+            else
+            {
+                direction = new Vector3(0f, 0f, Mathf.Sign(direction.z));
+            }
+        }
+
+        snappedDelta = direction * snappedMagnitude;
+        return true;
     }
 
     private static class ListPool<T>
