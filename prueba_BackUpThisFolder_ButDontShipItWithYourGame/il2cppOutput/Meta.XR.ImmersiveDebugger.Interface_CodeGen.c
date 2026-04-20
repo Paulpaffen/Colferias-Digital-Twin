@@ -67,13 +67,13 @@ static Il2CppMethodPointer s_methodPointers[28] =
 };
 static const int32_t s_InvokerIndices[28] = 
 {
-	39510,
+	39511,
 	24436,
-	37916,
-	37916,
-	37916,
-	37916,
-	39336,
+	37917,
+	37917,
+	37917,
+	37917,
+	39337,
 	9738,
 	24171,
 	7334,
@@ -94,7 +94,7 @@ static const int32_t s_InvokerIndices[28] =
 	24436,
 	18601,
 	18704,
-	39446,
+	39447,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Meta_XR_ImmersiveDebugger_Interface_CodeGenModule;
 const Il2CppCodeGenModule g_Meta_XR_ImmersiveDebugger_Interface_CodeGenModule = 

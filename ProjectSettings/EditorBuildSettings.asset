@@ -23,6 +23,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ub/menuUb 1.unity
     guid: a596c0e2112f8b54d83f3998a41d8d22
+  - enabled: 1
+    path: Assets/Scenes/ub/pruebas 1.unity
+    guid: e21dc21d31e660f4e8c09db3fe4936ea
+  - enabled: 1
+    path: Assets/Scenes/ub/colivriUb 1.unity
+    guid: ad2c17fb4167bbe4f820461f65d6905d
   - enabled: 0
     path: Assets/Samples/Ubiq/1.0.0-pre.16/Demo (XRI)/Demo.unity
     guid: 2de505d34345ab340bdde30d419b24eb

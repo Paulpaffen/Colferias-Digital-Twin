@@ -794,6 +794,9 @@ struct LinkedSlot_t0F19A078992168BE7C3A34BE7C0ED9D0B3859584 : public RuntimeObje
 struct ListPool_1_t1CD698611F020460A78627436C9998ACEB6ABAA4  : public RuntimeObject
 {
 };
+struct ListPool_1_t27F910BF6646E3C664D1C02FB6BB15B7ADBA0AEB  : public RuntimeObject
+{
+};
 struct ListPool_1_tFD21C4E0A767AF5AA45663110936775BB10FF2AF  : public RuntimeObject
 {
 };
@@ -2593,6 +2596,10 @@ struct EqualityComparer_1_t5E57E7996DE987923E9FBE8D358D7105F51EBBAC_StaticFields
 struct ListPool_1_t1CD698611F020460A78627436C9998ACEB6ABAA4_StaticFields
 {
 	Stack_1_tF89C1DB23F675E9DE120483ABED78E2C2B5203D9* ___Pool;
+};
+struct ListPool_1_t27F910BF6646E3C664D1C02FB6BB15B7ADBA0AEB_StaticFields
+{
+	Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* ___Pool;
 };
 struct ListPool_1_tFD21C4E0A767AF5AA45663110936775BB10FF2AF_StaticFields
 {
@@ -4916,6 +4923,22 @@ inline void Stack_1__ctor_mA1315DC287C45DF9C2E3EBB0C8C87AFC256DF401 (Stack_1_tF8
 {
 	((  void (*) (Stack_1_tF89C1DB23F675E9DE120483ABED78E2C2B5203D9*, const RuntimeMethod*))Stack_1__ctor_m70E8EDA96A608CE9BAB7FC8313B233AADA573BD4_gshared)(__this, method);
 }
+inline int32_t Stack_1_get_Count_m2D265EC17839E626188C01E00021D447F8A7A1F8_inline (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*, const RuntimeMethod*))Stack_1_get_Count_mD08AE71D49787D30DDD9D484BCD323D646744D2E_gshared_inline)(__this, method);
+}
+inline List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* Stack_1_Pop_m2F4B269E1B3806830E40FA48571EBF67D0086A53 (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* __this, const RuntimeMethod* method)
+{
+	return ((  List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* (*) (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*, const RuntimeMethod*))Stack_1_Pop_m2AFF69249659372F07EE25817DBCAFE74E1CF778_gshared)(__this, method);
+}
+inline void Stack_1_Push_mCB7FEFCA8DD08E141804687B85E7EBD726F32BFB (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* __this, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, const RuntimeMethod*))Stack_1_Push_m709DD11BC1291A905814182CF9A367DE7399A778_gshared)(__this, ___0_item, method);
+}
+inline void Stack_1__ctor_mA511D719C08FB27A2C92A7F91489447ADCCCC603 (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*, const RuntimeMethod*))Stack_1__ctor_m70E8EDA96A608CE9BAB7FC8313B233AADA573BD4_gshared)(__this, method);
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA (RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149 (RuntimeObject* ___0_obj, bool* ___1_lockTaken, const RuntimeMethod* method) ;
 inline bool HashSet_1_Add_m3104BC44BCB17CA930055E8179D9C0226BB6178D (HashSet_1_t13A51EBB2123C63BC3B65B82284E62E0E2326A4A* __this, List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___0_item, const RuntimeMethod* method)
@@ -4934,18 +4957,6 @@ inline void HashSet_1__ctor_mE7DDBB69D1EF65F092AC2C698E2AB633CB7097D4 (HashSet_1
 {
 	((  void (*) (HashSet_1_t13A51EBB2123C63BC3B65B82284E62E0E2326A4A*, const RuntimeMethod*))HashSet_1__ctor_m9132EE1422BAA45E44B7FFF495F378790D36D90E_gshared)(__this, method);
 }
-inline int32_t Stack_1_get_Count_m2D265EC17839E626188C01E00021D447F8A7A1F8_inline (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* __this, const RuntimeMethod* method)
-{
-	return ((  int32_t (*) (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*, const RuntimeMethod*))Stack_1_get_Count_mD08AE71D49787D30DDD9D484BCD323D646744D2E_gshared_inline)(__this, method);
-}
-inline void Stack_1_Push_mCB7FEFCA8DD08E141804687B85E7EBD726F32BFB (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* __this, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ___0_item, const RuntimeMethod* method)
-{
-	((  void (*) (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, const RuntimeMethod*))Stack_1_Push_m709DD11BC1291A905814182CF9A367DE7399A778_gshared)(__this, ___0_item, method);
-}
-inline List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* Stack_1_Pop_m2F4B269E1B3806830E40FA48571EBF67D0086A53 (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* __this, const RuntimeMethod* method)
-{
-	return ((  List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* (*) (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*, const RuntimeMethod*))Stack_1_Pop_m2AFF69249659372F07EE25817DBCAFE74E1CF778_gshared)(__this, method);
-}
 inline bool HashSet_1_Add_m409AF9667447A4215F9E261384AD52A1AF999502 (HashSet_1_t6A54CC41497D9D8ADFE43C301A06D1CF5E99D76D* __this, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ___0_item, const RuntimeMethod* method)
 {
 	return ((  bool (*) (HashSet_1_t6A54CC41497D9D8ADFE43C301A06D1CF5E99D76D*, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, const RuntimeMethod*))HashSet_1_Add_m2CD7657B3459B61DD4BBA47024AC71F7D319658B_gshared)(__this, ___0_item, method);
@@ -4957,10 +4968,6 @@ inline bool HashSet_1_Contains_m5F19C1199B4EDB702D5C49CE5E45DF8A009C7C61 (HashSe
 inline bool HashSet_1_Remove_m2A45BFC00B4F69434B867186F77B471834873081 (HashSet_1_t6A54CC41497D9D8ADFE43C301A06D1CF5E99D76D* __this, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ___0_item, const RuntimeMethod* method)
 {
 	return ((  bool (*) (HashSet_1_t6A54CC41497D9D8ADFE43C301A06D1CF5E99D76D*, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, const RuntimeMethod*))HashSet_1_Remove_mF1D84C0A2829DDA2A0CEE1D82A5B999B5F6627CB_gshared)(__this, ___0_item, method);
-}
-inline void Stack_1__ctor_mA511D719C08FB27A2C92A7F91489447ADCCCC603 (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*, const RuntimeMethod*))Stack_1__ctor_m70E8EDA96A608CE9BAB7FC8313B233AADA573BD4_gshared)(__this, method);
 }
 inline void HashSet_1__ctor_mF70AE330C742F4AFED4120BF31FBD5F52B3A3BEB (HashSet_1_t6A54CC41497D9D8ADFE43C301A06D1CF5E99D76D* __this, const RuntimeMethod* method)
 {
@@ -15558,11 +15565,11 @@ IL2CPP_EXTERN_C  String_t* ListPair_2_ToString_mCB68193559D928E7F8F356C16645A41A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141482
+// Method Definition Index: 140661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ListPool_1_Get_m8130C7E5E0D7585D5839A553850CBF8BC0E95ED9_gshared (const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:240>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:335>
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2));
 		Stack_1_tF89C1DB23F675E9DE120483ABED78E2C2B5203D9* L_0 = ((ListPool_1_t1CD698611F020460A78627436C9998ACEB6ABAA4_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool;
 		NullCheck(L_0);
@@ -15589,29 +15596,29 @@ IL_0013:
 		return L_4;
 	}
 }
-// Method Definition Index: 141483
+// Method Definition Index: 140662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListPool_1_Release_mE19C5E9A110A81EAFE42CCDCB723CC6C17F009B1_gshared (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___0_list, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:245>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:340>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_0 = ___0_list;
 		NullCheck(L_0);
 		List_1_Clear_mF6795DE5F49C1D0B91D6A0955F448B22970D67A9_inline(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:246>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:341>
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2));
 		Stack_1_tF89C1DB23F675E9DE120483ABED78E2C2B5203D9* L_1 = ((ListPool_1_t1CD698611F020460A78627436C9998ACEB6ABAA4_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool;
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_2 = ___0_list;
 		NullCheck(L_1);
 		Stack_1_Push_mE375F23BAAB2A6166CCA74011F9069897E73D21B(L_1, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8));
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:247>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:342>
 		return;
 	}
 }
-// Method Definition Index: 141484
+// Method Definition Index: 140663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListPool_1__cctor_m093EC94F09986BC78554508BC6BD7C56335F669C_gshared (const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:236>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:331>
 		Stack_1_tF89C1DB23F675E9DE120483ABED78E2C2B5203D9* L_0 = (Stack_1_tF89C1DB23F675E9DE120483ABED78E2C2B5203D9*)il2cpp_codegen_object_new(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 1));
 		Stack_1__ctor_mA1315DC287C45DF9C2E3EBB0C8C87AFC256DF401(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 9));
 		((ListPool_1_t1CD698611F020460A78627436C9998ACEB6ABAA4_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool = L_0;
@@ -15627,11 +15634,80 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListPool_1__cctor_m093EC94F09986BC785545
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141482
+// Method Definition Index: 140661
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ListPool_1_Get_mBCDD8EA740CBAC5A28DCF2B515B20DF418AEECCA_gshared (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:335>
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2));
+		Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* L_0 = ((ListPool_1_t27F910BF6646E3C664D1C02FB6BB15B7ADBA0AEB_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = Stack_1_get_Count_m2D265EC17839E626188C01E00021D447F8A7A1F8_inline(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3));
+		if ((((int32_t)L_1) > ((int32_t)0)))
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_2 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 4));
+		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		return L_2;
+	}
+
+IL_0013:
+	{
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2));
+		Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* L_3 = ((ListPool_1_t27F910BF6646E3C664D1C02FB6BB15B7ADBA0AEB_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool;
+		NullCheck(L_3);
+		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_4;
+		L_4 = Stack_1_Pop_m2F4B269E1B3806830E40FA48571EBF67D0086A53(L_3, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 6));
+		return L_4;
+	}
+}
+// Method Definition Index: 140662
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListPool_1_Release_mE125072CDE53C4EE7454497492F460C6D2BE8D2F_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ___0_list, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:340>
+		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = ___0_list;
+		NullCheck(L_0);
+		List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_inline(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:341>
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2));
+		Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* L_1 = ((ListPool_1_t27F910BF6646E3C664D1C02FB6BB15B7ADBA0AEB_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool;
+		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_2 = ___0_list;
+		NullCheck(L_1);
+		Stack_1_Push_mCB7FEFCA8DD08E141804687B85E7EBD726F32BFB(L_1, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8));
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:342>
+		return;
+	}
+}
+// Method Definition Index: 140663
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListPool_1__cctor_m03D8A24DD769AE05CBEEA8636277AFAB6E2903C3_gshared (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:331>
+		Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF* L_0 = (Stack_1_t08E9B72954DC89AD9AC1DCAFDC7EFFDB16799DDF*)il2cpp_codegen_object_new(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 1));
+		Stack_1__ctor_mA511D719C08FB27A2C92A7F91489447ADCCCC603(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 9));
+		((ListPool_1_t27F910BF6646E3C664D1C02FB6BB15B7ADBA0AEB_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((ListPool_1_t27F910BF6646E3C664D1C02FB6BB15B7ADBA0AEB_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool), (void*)L_0);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 140661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* ListPool_1_Get_mD4688F921A8B29BA08A443D1E02EA52CE4167E8D_gshared (const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:240>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:335>
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2));
 		Stack_1_tA64CACBCB3F0BEBD7D78014706D4080E7C6B0376* L_0 = ((ListPool_1_tFD21C4E0A767AF5AA45663110936775BB10FF2AF_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool;
 		NullCheck(L_0);
@@ -15658,29 +15734,29 @@ IL_0013:
 		return L_4;
 	}
 }
-// Method Definition Index: 141483
+// Method Definition Index: 140662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListPool_1_Release_m05F122C6A20443E5F13CA7ED7E9B446B0A5E2581_gshared (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* ___0_list, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:245>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:340>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_0 = ___0_list;
 		NullCheck(L_0);
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7)))(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:246>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:341>
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2));
 		Stack_1_tA64CACBCB3F0BEBD7D78014706D4080E7C6B0376* L_1 = ((ListPool_1_tFD21C4E0A767AF5AA45663110936775BB10FF2AF_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool;
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_2 = ___0_list;
 		NullCheck(L_1);
 		InvokerActionInvoker1< List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8), L_1, L_2);
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:247>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:342>
 		return;
 	}
 }
-// Method Definition Index: 141484
+// Method Definition Index: 140663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListPool_1__cctor_m658C42F1CC77FEB575427DD4956F9D7DFFA5B0C9_gshared (const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:236>
+		//<source_info:C:/Users/palep/Colferias-Digital-Twin/Assets/Scripts/OffsetCubeVisualizer.cs:331>
 		Stack_1_tA64CACBCB3F0BEBD7D78014706D4080E7C6B0376* L_0 = (Stack_1_tA64CACBCB3F0BEBD7D78014706D4080E7C6B0376*)il2cpp_codegen_object_new(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 1));
 		((  void (*) (Stack_1_tA64CACBCB3F0BEBD7D78014706D4080E7C6B0376*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 9)))(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 9));
 		((ListPool_1_tFD21C4E0A767AF5AA45663110936775BB10FF2AF_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___Pool = L_0;
