@@ -12,15 +12,6 @@ EditorBuildSettings:
     path: Assets/Scenes/ub/MRUB.unity
     guid: 51b2216a69cbd4f43bdb06c693805a44
   - enabled: 1
-    path: Assets/Scenes/ub/menuUb.unity
-    guid: dfaa3f53983b13b44a2d24d450c4ceeb
-  - enabled: 1
-    path: Assets/Scenes/ub/pruebas.unity
-    guid: 873ed955c68c5dd44beb5954518a0626
-  - enabled: 1
-    path: Assets/Scenes/ub/colivriUb.unity
-    guid: f8263b70cdc59cd488c08757f5421a0b
-  - enabled: 1
     path: Assets/Scenes/ub/menuUb 1.unity
     guid: a596c0e2112f8b54d83f3998a41d8d22
   - enabled: 1
@@ -29,6 +20,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ub/colivriUb 1.unity
     guid: ad2c17fb4167bbe4f820461f65d6905d
+  - enabled: 1
+    path: Assets/Scenes/ub/Sala.unity
+    guid: 5aa88a667a58a4e5cbb33b81b37474be
+  - enabled: 0
+    path: Assets/Scenes/ub/menuUb.unity
+    guid: dfaa3f53983b13b44a2d24d450c4ceeb
+  - enabled: 0
+    path: Assets/Scenes/ub/pruebas.unity
+    guid: 873ed955c68c5dd44beb5954518a0626
+  - enabled: 0
+    path: Assets/Scenes/ub/colivriUb.unity
+    guid: f8263b70cdc59cd488c08757f5421a0b
   - enabled: 0
     path: Assets/Samples/Ubiq/1.0.0-pre.16/Demo (XRI)/Demo.unity
     guid: 2de505d34345ab340bdde30d419b24eb

@@ -33,12 +33,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -57,7 +55,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -67,10 +64,7 @@
             "name": "Animator",
             "scenes": [
               "Assets/Scenes/menu.unity",
-              "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -81,7 +75,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 1,
@@ -98,7 +91,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -149,8 +141,8 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
-              "Assets/Scenes/ub/MRUB.unity"
+              "Assets/Scenes/ub/MRUB.unity",
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -160,7 +152,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -171,8 +162,8 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
-              "Assets/Scenes/ub/MRUB.unity"
+              "Assets/Scenes/ub/MRUB.unity",
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -188,7 +179,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -199,7 +189,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -239,8 +228,8 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
-              "Assets/Scenes/ub/MRUB.unity"
+              "Assets/Scenes/ub/MRUB.unity",
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -264,12 +253,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -291,12 +278,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -312,12 +297,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -337,8 +320,7 @@
           {
             "name": "Halo",
             "scenes": [
-              "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity"
+              "Assets/Scenes/ub/colivriUb 1.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -351,10 +333,7 @@
           },
           {
             "name": "LODGroup",
-            "scenes": [
-              "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
@@ -363,12 +342,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -377,9 +354,8 @@
             "name": "Light",
             "scenes": [
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -407,12 +383,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -421,7 +395,6 @@
             "name": "LineRenderer",
             "scenes": [
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -438,12 +411,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -453,12 +424,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -468,12 +437,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -483,12 +450,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -498,12 +463,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -519,12 +482,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -534,12 +495,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -579,9 +538,7 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -598,12 +555,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -639,12 +594,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -660,7 +613,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -677,7 +629,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -688,7 +639,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -705,7 +655,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -1229,7 +1178,6 @@
             "name": "ParticleSystem",
             "scenes": [
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -1239,7 +1187,6 @@
             "name": "ParticleSystemRenderer",
             "scenes": [
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -1255,12 +1202,10 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity",
               "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/Sala.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1270,9 +1215,7 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -1282,7 +1225,6 @@
             "name": "CharacterController",
             "scenes": [
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -1315,13 +1257,9 @@
           {
             "name": "MeshCollider",
             "scenes": [
-              "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
-              "Assets/Scenes/ub/pruebas 1.unity",
-              "Assets/Scenes/ub/pruebas.unity"
+              "Assets/Scenes/ub/pruebas 1.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1343,7 +1281,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -1354,7 +1291,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -1804,9 +1740,7 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/colivriUb 1.unity",
-              "Assets/Scenes/ub/colivriUb.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -1852,7 +1786,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,
@@ -1869,7 +1802,6 @@
             "scenes": [
               "Assets/Scenes/menu.unity",
               "Assets/Scenes/ub/menuUb 1.unity",
-              "Assets/Scenes/ub/menuUb.unity",
               "Assets/Scenes/ub/MRUB.unity"
             ],
             "dependencyType": 0,

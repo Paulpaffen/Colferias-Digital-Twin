@@ -18761,6 +18761,11 @@ struct RemoteTargetState_tC346091965B048F3D4DD9C73476C56B3FD93E444  : public Run
 	bool ___hasLastVirtualPosition;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___lastVirtualPosition;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___cumulativeTeleportOffset;
+	float ___initGraceEndTime;
+	bool ___hasEverTeleported;
+	float ___scaleProgress;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___instanceMaterial;
+	TextMeshPro_t4560AB28A3EAF503895A781A9C625273D833270E* ___label;
 };
 struct PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B 
 {
@@ -31244,7 +31249,13 @@ struct FixerRemotePhysicalCubeVisualizer_tDDC14136ABABFF0C9263400696D71EBFFDDB81
 	float ___verticalOffset;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___cubeScale;
 	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___cubeMaterial;
+	float ___fadeDuration;
+	float ___hideThreshold;
+	bool ___showLabel;
+	float ___labelHeight;
+	float ___labelFontSize;
 	bool ___compensateRemoteTeleports;
+	float ___newAvatarGracePeriodSeconds;
 	float ___remoteMinTeleportDistance;
 	float ___remoteExpectedStepDistance;
 	float ___remoteStepDistanceTolerance;
@@ -31252,8 +31263,8 @@ struct FixerRemotePhysicalCubeVisualizer_tDDC14136ABABFF0C9263400696D71EBFFDDB81
 	bool ___applyLocalFrameOffset;
 	Dictionary_2_tD858B2B8A2ED484974BEA2B9E2AE300795D14700* ___statesByKey;
 	HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* ___activeKeys;
+	int32_t ___nextPeerIndex;
 	float ___nextRefreshAt;
-	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___runtimeFallbackMaterial;
 };
 struct FriendsMatchmaking_t2947ECA54C91BCC221B86325F065EB9DFE7D9B0A  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
