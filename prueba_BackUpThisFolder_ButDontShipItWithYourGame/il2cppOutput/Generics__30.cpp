@@ -16981,7 +16981,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictionary_2__cctor_m96B4F76D0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135640
+// Method Definition Index: 135645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentQueueFormatter_1_Add_m191900816365071A49108BA376BCE36D2412FA63_gshared (ConcurrentQueueFormatter_1_tA1F178940FE7077625B8719173DA1DA26C3FA657* __this, ConcurrentQueue_1_t94DD2648ECD2CD2F820284EB39B21F7D62F72C56** ___0_collection, int32_t ___1_index, Il2CppFullySharedGenericAny ___2_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tB8F3B498D11C5B8E0A046F4C4A5DC38F7C47CA67 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
@@ -16997,7 +16997,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentQueueFormatter_1_Add_m19190081
 		return;
 	}
 }
-// Method Definition Index: 135641
+// Method Definition Index: 135646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConcurrentQueue_1_t94DD2648ECD2CD2F820284EB39B21F7D62F72C56* ConcurrentQueueFormatter_1_Create_m874A0601DACACB4322AA12D5FD57BF8E8F8F5D45_gshared (ConcurrentQueueFormatter_1_tA1F178940FE7077625B8719173DA1DA26C3FA657* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17007,7 +17007,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConcurrentQueue_1_t94DD2648ECD2CD2F820284EB39
 		return L_0;
 	}
 }
-// Method Definition Index: 135642
+// Method Definition Index: 135647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentQueueFormatter_1__ctor_mB122FD31B51238756C13C8561FE538A78E8A8EC3_gshared (ConcurrentQueueFormatter_1_tA1F178940FE7077625B8719173DA1DA26C3FA657* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22574,7 +22574,7 @@ IL_005a_1:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135643
+// Method Definition Index: 135648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentStackFormatter_1_Add_m1DB130D8299C57499AE5F39456558ACAE973D7B8_gshared (ConcurrentStackFormatter_1_tD7A360E00A7E1FE55AD49C91866CFF0B665BB653* __this, ArrayBuffer_1_t580D87FAC52DB6DA346162227F1F4615B3CF6DCB* ___0_collection, int32_t ___1_index, Il2CppFullySharedGenericAny ___2_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tB29D14FE026255E0F43E561F5D4E49DC69632105 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
@@ -22588,7 +22588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentStackFormatter_1_Add_m1DB130D8
 		return;
 	}
 }
-// Method Definition Index: 135644
+// Method Definition Index: 135649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArrayBuffer_1_t580D87FAC52DB6DA346162227F1F4615B3CF6DCB ConcurrentStackFormatter_1_Create_m8060A92A14AB39CE7D1D8CA806CD95F318C337B5_gshared (ConcurrentStackFormatter_1_tD7A360E00A7E1FE55AD49C91866CFF0B665BB653* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22599,7 +22599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ArrayBuffer_1_t580D87FAC52DB6DA346162227F1F46
 		return L_0;
 	}
 }
-// Method Definition Index: 135645
+// Method Definition Index: 135650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConcurrentStack_1_t366DDEEF273E2EBA93895B8B26EE600C462620A3* ConcurrentStackFormatter_1_Complete_m5F1FAE74C9D554D5E1B686B1C3F686C97B4D9AC4_gshared (ConcurrentStackFormatter_1_tD7A360E00A7E1FE55AD49C91866CFF0B665BB653* __this, ArrayBuffer_1_t580D87FAC52DB6DA346162227F1F4615B3CF6DCB* ___0_intermediateCollection, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tB29D14FE026255E0F43E561F5D4E49DC69632105 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
@@ -22654,7 +22654,7 @@ IL_0029:
 		return L_12;
 	}
 }
-// Method Definition Index: 135646
+// Method Definition Index: 135651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentStackFormatter_1__ctor_mD7BB51B65AAC2C7511435D14D441487848A9E8A9_gshared (ConcurrentStackFormatter_1_tD7A360E00A7E1FE55AD49C91866CFF0B665BB653* __this, const RuntimeMethod* method) 
 {
 	{

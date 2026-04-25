@@ -29828,7 +29828,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaskSource__ctor_m22263A8E59DE9073482654
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 136030
+// Method Definition Index: 136035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaskValueFormatter_1_Serialize_m9D952EDF9C0987CEA13A8ED25A48FF7D895DC747_gshared (TaskValueFormatter_1_tD057BEE18441690078A01979D2CC995EE299320F* __this, JsonWriter_t76E122B737DD79975E835A95D9F85B09D0792EA2* ___0_writer, Task_1_tDF1FF540D7D2248A08580387A39717B7FB7A9CF9* ___1_value, RuntimeObject* ___2_formatterResolver, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29873,7 +29873,7 @@ IL_000a:
 		return;
 	}
 }
-// Method Definition Index: 136031
+// Method Definition Index: 136036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tDF1FF540D7D2248A08580387A39717B7FB7A9CF9* TaskValueFormatter_1_Deserialize_m531BABD9067A991C3481C6E2E1DE0E845345BFE9_gshared (TaskValueFormatter_1_tD057BEE18441690078A01979D2CC995EE299320F* __this, JsonReader_tC309CFE30F38792D0E9F8D388FC2519EC4C23609* ___0_reader, RuntimeObject* ___1_formatterResolver, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29918,7 +29918,7 @@ IL_000a:
 		return L_7;
 	}
 }
-// Method Definition Index: 136032
+// Method Definition Index: 136037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaskValueFormatter_1__ctor_m22EF97C10A278D04A4C80FC1BA6395B271A1FA89_gshared (TaskValueFormatter_1_tD057BEE18441690078A01979D2CC995EE299320F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -34244,7 +34244,7 @@ IL_000d:
 		return;
 	}
 }
-// Method Definition Index: 135440
+// Method Definition Index: 135445
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void JsonWriter_WriteNull_m1CCDF931D743F8CA2E69D69BEE65DC50132EEA42_inline (JsonWriter_t76E122B737DD79975E835A95D9F85B09D0792EA2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -35176,7 +35176,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TaskAwaiter_1__ctor_m35D7CC7
 		return;
 	}
 }
-// Method Definition Index: 136045
+// Method Definition Index: 136050
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BinaryUtil_EnsureCapacity_mBF0A62A1154D32F0C3AABCDD7E8F8D9A3D5F87A3_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_bytes, int32_t ___1_offset, int32_t ___2_appendLength, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;

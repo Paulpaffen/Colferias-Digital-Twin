@@ -42,6 +42,12 @@ public class XROriginPersist : MonoBehaviour
             DontDestroyOnLoad(eventSystem.gameObject);
         }
 
+        // Primera creación del rig: aplicar la calibración de yaw capturada en el menú MR
+        if (!lastPose.HasValue && CalibrationData.YawDegrees != 0f)
+        {
+            transform.rotation = Quaternion.Euler(0f, -CalibrationData.YawDegrees, 0f);
+        }
+
         if (lastPose.HasValue)
         {
             ApplyPose(lastPose.Value);
