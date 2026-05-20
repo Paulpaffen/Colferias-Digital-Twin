@@ -37,7 +37,7 @@ Key challenges addressed:
 |---|---|---|
 | Corferias (convention center, Bogotá) | Digital twin | ✅ Active |
 | Colivri Lab (U. Andes) | Digital twin (adapted) | ✅ Active |
-| Gaming Room | Reconstructed space | ✅ Active |
+| Gaming Room (U. Andes)| Digital twin | ✅ Active |
 | 1930s Historical Space | Reconstructed space | ✅ Active |
 | 2010s Historical Space | Reconstructed space | ✅ Active |
 
@@ -126,11 +126,12 @@ Validated across all 5 spaces listed above.
 ### Setup
 1. Clone the repository
    ```bash
-   git clone https://github.com/<your-username>/<repo-name>.git
+   git clone https://github.com/Paulpaffen/Corferias-Digital-Twin.git
    ```
 2. Open the project in Unity
 3. Connect your Meta Quest via USB and enable Developer Mode
-4. Build and run to device via **File → Build Settings → Android**
+4. Build to device via **File → Build Settings → Android**
+5. run locally in meta quest with the apk
 
 ### Calibration Setup (physical space)
 Before running a multi-user session in a real space:
@@ -139,24 +140,6 @@ Before running a multi-user session in a real space:
 3. Put on the headset while seated in the chair
 4. In the menu scene, extend your right arm toward the reference cube and hold **button A** for ~0.8 s
 5. Load your target twin space
-
----
-
-## Project Status
-
-| Area | Status |
-|---|---|
-| Dual VR/MR rig switching | ✅ Complete |
-| Multi-user avatar sync (Ubiq) | ✅ Complete |
-| Teleport offset tracking | ✅ Complete |
-| Physical-virtual calibration protocol | ✅ Complete (qualitative validation) |
-| Remote physical position visualizer | ✅ Complete |
-| Corferias digital twin | ✅ Complete |
-| Colivri digital twin | ✅ Complete |
-| Formal user study (IPQ, SUS, error metrics) | 🔲 Planned |
-| Automatic calibration (QR / Spatial Anchors) | 🔲 Planned |
-| Asymmetric VR+MR cross-space sessions | 🔲 Planned |
-| Dynamic in-session recalibration | 🔲 Planned |
 
 ---
 
