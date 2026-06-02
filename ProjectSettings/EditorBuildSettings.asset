@@ -23,6 +23,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ub/Sala.unity
     guid: 5aa88a667a58a4e5cbb33b81b37474be
+  - enabled: 1
+    path: Assets/Scenes/ub/2010.unity
+    guid: 8bfb6828d52190b4cb8b5e64635b3790
+  - enabled: 1
+    path: Assets/Scenes/ub/1930.unity
+    guid: 9d28d840d7f4cf14d9c164712d329c53
   - enabled: 0
     path: Assets/Scenes/ub/menuUb.unity
     guid: dfaa3f53983b13b44a2d24d450c4ceeb

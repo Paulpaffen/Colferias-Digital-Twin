@@ -35,6 +35,7 @@ ExportedObj/
 *.csproj
 *.unityproj
 *.sln
+*.slnx
 *.suo
 *.tmp
 *.user
@@ -62,6 +63,23 @@ sysinfo.txt
 *.unitypackage.meta
 *.app
 
+# Unity build output folders
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_DoNotShip/
+
+# Unity Android CMake temp directory
+/.utmp/
+
+# Unity Editor generated schemas and API reference files
+/UIElementsSchema/
+/ComputeCommandBuffer.cs
+/IBaseCommandBuffer.cs
+/IComputeCommandBuffer.cs
+/IRasterCommandBuffer.cs
+/IUnsafeCommandBuffer.cs
+/RasterCommandBuffer.cs
+/UnsafeCommandBuffer.cs
+
 # Crashlytics generated file
 crashlytics-build.properties
 
@@ -71,3 +89,6 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Claude Code local configuration
+/.claude/
