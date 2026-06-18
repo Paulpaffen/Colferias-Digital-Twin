@@ -92,3 +92,6 @@ crashlytics-build.properties
 
 # Claude Code local configuration
 /.claude/
+
+# Documentación interna de red (no subir)
+/conexion de red.md
